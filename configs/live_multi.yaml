@@ -1,0 +1,77 @@
+# Live Multi-Symbol Configuration (FX + XAU)
+# MRBEN_FX Go-Live Configuration
+
+trading:
+  mode: "LIVE"
+  symbols:
+    active:
+      - "EURUSD"
+      - "XAUUSD"
+    observe_only:
+      - "GBPUSD"
+      - "USDJPY"
+      - "USDCAD"
+  
+  thresholds:
+    buy: 0.512
+    sell: 0.488
+    hysteresis: 0.012
+    min_consecutive: 2
+    min_hold_bars: 3
+  
+  position_limits:
+    max_per_symbol: 2
+    max_total: 4
+  
+  spread_caps:
+    EURUSD: 2.0  # pips
+    GBPUSD: 2.0  # pips
+    USDJPY: 2.0  # pips
+    USDCAD: 2.0  # pips
+    XAUUSD: 0.60  # dollars
+  
+  cooldown_seconds: 300
+  
+  risk_management:
+    max_drawdown_percent: 8.0
+    risk_per_trade: 0.02
+    position_sizing: "dynamic_atr"
+    
+  anti_chop:
+    enabled: true
+    min_atr_ratio: 0.5
+    volatility_threshold: 0.3
+    
+  trailing_stops:
+    enabled: true
+    modes: ["atr", "breakeven", "step", "hybrid"]
+    atr_multiplier: 2.0
+    step_size_pips: 10
+    breakeven_trigger_pips: 15
+
+mt5:
+  login: ${MT5_LOGIN}
+  password: ${MT5_PASSWORD}
+  server: ${MT5_SERVER}
+  path: ${MT5_PATH}
+  timeout: 60000
+  
+logging:
+  level: "INFO"
+  file: "logs/live/orchestrator_fx_{timestamp}.log"
+  trade_executions: true
+  position_updates: true
+  signal_generation: true
+  
+monitoring:
+  heartbeat_interval: 60
+  alert_thresholds:
+    max_drawdown: 8.0
+    min_sharpe_30min: 0.8
+    max_errors_30min: 3
+    
+supervisor:
+  auto_restart: true
+  auto_heal: true
+  reconnect_mt5: true
+  max_restart_attempts: 3

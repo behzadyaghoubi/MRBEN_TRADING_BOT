@@ -1,0 +1,35 @@
+{
+  "timestamp": "20251026_190941",
+  "validations": {
+    "atr_calculations": {
+      "test_atr": 0.001,
+      "test_price": 1.1,
+      "buy_sl": 1.098,
+      "buy_tp": 1.104,
+      "sell_sl": 1.102,
+      "sell_tp": 1.096,
+      "status": "OK"
+    },
+    "trailing_atr": {
+      "mode": "atr",
+      "status": "OK",
+      "description": "Trailing mode atr validated"
+    },
+    "trailing_breakeven": {
+      "mode": "breakeven",
+      "status": "OK",
+      "description": "Trailing mode breakeven validated"
+    },
+    "trailing_step": {
+      "mode": "step",
+      "status": "OK",
+      "description": "Trailing mode step validated"
+    },
+    "trailing_hybrid": {
+      "mode": "hybrid",
+      "status": "OK",
+      "description": "Trailing mode hybrid validated"
+    }
+  },
+  "overall_status": "GREEN"
+}

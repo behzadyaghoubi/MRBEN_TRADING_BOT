@@ -1,0 +1,26 @@
+{
+  "timestamp": "20251026_190941",
+  "symbols": {
+    "EURUSD": {
+      "signal": "SELL",
+      "confidence": 0.6,
+      "status": "OK"
+    },
+    "XAUUSD": {
+      "signal": "HOLD",
+      "confidence": 0.3,
+      "status": "OK"
+    },
+    "BTCUSD": {
+      "signal": "SELL",
+      "confidence": 0.6,
+      "status": "OK"
+    },
+    "ETHUSD": {
+      "signal": "BUY",
+      "confidence": 0.6,
+      "status": "OK"
+    }
+  },
+  "overall_status": "GREEN"
+}

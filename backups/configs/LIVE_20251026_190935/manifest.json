@@ -1,0 +1,31 @@
+{
+  "timestamp": "20251026_190935",
+  "files": {
+    "live_multi.yaml": {
+      "original_path": "/workspace/configs/live_multi.yaml",
+      "backup_path": "/workspace/backups/configs/LIVE_20251026_190935/live_multi.yaml",
+      "size": 1451
+    },
+    "live_multi_crypto.yaml": {
+      "original_path": "/workspace/configs/live_multi_crypto.yaml",
+      "backup_path": "/workspace/backups/configs/LIVE_20251026_190935/live_multi_crypto.yaml",
+      "size": 1461
+    },
+    "settings.json": {
+      "original_path": "/workspace/config/settings.json",
+      "backup_path": "/workspace/backups/configs/LIVE_20251026_190935/settings.json",
+      "size": 1215
+    },
+    "deployment_config.yaml": {
+      "original_path": "/workspace/mrben/deployment_config.yaml",
+      "backup_path": "/workspace/backups/configs/LIVE_20251026_190935/deployment_config.yaml",
+      "size": 7238
+    }
+  },
+  "hashes": {
+    "live_multi.yaml": "79d79f53c5db87b5096b07bae7b562fd845ea59c3ecd2341662230650ab1e287",
+    "live_multi_crypto.yaml": "de145eeb5277ca734a09fec1f83af0a7a603723fc09306e0ff3f59fa5162f86f",
+    "settings.json": "08e89a25e0c597193306f9d3f63a5656570ef196b766b382118269a4c0084373",
+    "deployment_config.yaml": "bc0228330bebc5cc08b7b3b443859427ba034d2d196d111c3f547a38984f465c"
+  }
+}
