@@ -1,0 +1,19 @@
+{
+  "gate_summary": "RED",
+  "gates": {
+    "MT5_CONNECTION": {
+      "status": "RED",
+      "reason": "MetaTrader5 module not installed"
+    },
+    "CONFIGS": {
+      "status": "RED",
+      "reason": "Missing configs: configs/live_multi.yaml, configs/live_multi_crypto.yaml"
+    },
+    "CLI": {
+      "status": "RED",
+      "reason": "mrben_fx package not importable"
+    }
+  },
+  "action": "NO_GO",
+  "ts": "20251026_190912"
+}

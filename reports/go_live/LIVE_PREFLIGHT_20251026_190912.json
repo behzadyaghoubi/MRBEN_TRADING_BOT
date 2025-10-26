@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "20251026_190912",
+  "git_sha": "8bc8780",
+  "python": {
+    "cmd": "python3",
+    "version": "3.13.3"
+  },
+  "venv_active": false,
+  "os": "Linux-6.1.147-x86_64-with-glibc2.41",
+  "disk_free_gb": 121.2,
+  "metatrader5_installed": false,
+  "mrben_fx_installed": false,
+  "encodings_ok": true,
+  "large_files_over_100MB": [],
+  "inventory": {
+    "expected_configs_present": false,
+    "expected_cli_present": false,
+    "present_alternative_configs": [
+      "config/config.yaml",
+      "config/default.yaml",
+      "mrben/config/config.yaml"
+    ]
+  },
+  "status": "FAIL_CLOSED"
+}
