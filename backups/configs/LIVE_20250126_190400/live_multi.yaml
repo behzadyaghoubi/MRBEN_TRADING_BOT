@@ -1,0 +1,63 @@
+# MRBEN_FX Live Multi-Symbol Configuration
+# FX + XAU Trading Configuration
+
+trading:
+  mode: live
+  symbols:
+    active:
+      - EURUSD
+      - XAUUSD
+    observe_only:
+      - GBPUSD
+      - USDJPY
+      - USDCAD
+  
+  timeframes:
+    primary: M15
+    secondary: H1
+  
+  thresholds:
+    buy: 0.512
+    sell: 0.488
+    hysteresis: 0.012
+    min_consecutive: 2
+    min_hold_bars: 3
+
+risk_management:
+  position_limits:
+    per_symbol: 2
+    total: 4
+  
+  spread_caps:
+    eurusd: 2.0  # pips
+    xauusd: 0.60  # cents
+    gbpusd: 2.0  # pips
+    usdjpy: 2.0  # pips
+    usdcad: 2.0  # pips
+  
+  cooldown: 300  # seconds
+  max_drawdown: 0.08  # 8%
+  
+  anti_chop: true
+  dynamic_sl_tp: true
+  trailing: true
+
+execution:
+  magic_number: 20250126
+  deviation: 20
+  type_filling: IOC
+  type_time: GTC
+
+monitoring:
+  heartbeat_interval: 60  # seconds
+  auto_heal: true
+  alerts:
+    max_dd_threshold: 0.08
+    sharpe_threshold: 0.8
+    error_rate_threshold: 3  # per 30 min
+
+logging:
+  level: INFO
+  live_log: logs/live/orchestrator_fx.log
+  trade_log: data/live/trades.csv
+  reports_dir: reports/live/

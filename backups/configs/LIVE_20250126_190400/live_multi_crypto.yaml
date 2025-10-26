@@ -1,0 +1,57 @@
+# MRBEN_FX Live Multi-Symbol Crypto Configuration
+# BTC + ETH Trading Configuration
+
+trading:
+  mode: live
+  symbols:
+    active:
+      - BTCUSD
+      - ETHUSD
+    observe_only: []
+  
+  timeframes:
+    primary: M15
+    secondary: H1
+  
+  thresholds:
+    buy: 0.512
+    sell: 0.488
+    hysteresis: 0.012
+    min_consecutive: 2
+    min_hold_bars: 3
+
+risk_management:
+  position_limits:
+    per_symbol: 2
+    total: 4
+  
+  spread_caps:
+    btcusd: 50.0  # points
+    ethusd: 5.0   # points
+  
+  cooldown: 300  # seconds
+  max_drawdown: 0.08  # 8%
+  
+  anti_chop: true
+  dynamic_sl_tp: true
+  trailing: true
+
+execution:
+  magic_number: 20250126
+  deviation: 20
+  type_filling: IOC
+  type_time: GTC
+
+monitoring:
+  heartbeat_interval: 60  # seconds
+  auto_heal: true
+  alerts:
+    max_dd_threshold: 0.08
+    sharpe_threshold: 0.8
+    error_rate_threshold: 3  # per 30 min
+
+logging:
+  level: INFO
+  live_log: logs/live/orchestrator_crypto.log
+  trade_log: data/live/trades_crypto.csv
+  reports_dir: reports/live/
