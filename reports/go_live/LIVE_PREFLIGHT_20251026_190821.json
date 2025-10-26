@@ -1,0 +1,58 @@
+{
+  "timestamp_utc": "2025-10-26T19:08:21.803478+00:00",
+  "os": {
+    "platform": "Linux-6.1.147-x86_64-with-glibc2.41",
+    "system": "Linux",
+    "release": "6.1.147",
+    "version": "#1 SMP PREEMPT_DYNAMIC Tue Aug  5 21:01:56 UTC 2025",
+    "machine": "x86_64",
+    "python_executable": "/usr/bin/python3"
+  },
+  "python": {
+    "version": "3.13.3",
+    "implementation": "CPython",
+    "default_encoding": "utf-8"
+  },
+  "venv": {
+    "active": false,
+    "path": "",
+    "candidates_present": []
+  },
+  "git": {
+    "short_sha": "8bc8780"
+  },
+  "disk": {
+    "total_gb": 135.15,
+    "used_gb": 7.06,
+    "free_gb": 121.2
+  },
+  "encodings_ok": true,
+  "metatrader5": {
+    "present": false,
+    "version": null,
+    "import_error": "ModuleNotFoundError: No module named 'MetaTrader5'"
+  },
+  "required_files": {
+    "configs/live_multi.yaml": false,
+    "configs/live_multi_crypto.yaml": false,
+    "config/live_multi.yaml": false,
+    "config/live_multi_crypto.yaml": false,
+    "src/mrben_fx/live/multi_symbol.py": false,
+    "src/mrben_fx/live/multi_symbol_crypto.py": false
+  },
+  "large_files_top": [
+    {
+      "size_mb": 12.65,
+      "path": "book for mr ben/technical_analysis_4.pdf"
+    }
+  ],
+  "preflight_status": "RED",
+  "preflight_notes": {
+    "missing_required_files": [
+      "configs/live_multi.yaml",
+      "configs/live_multi_crypto.yaml",
+      "src/mrben_fx/live/multi_symbol.py",
+      "src/mrben_fx/live/multi_symbol_crypto.py"
+    ]
+  }
+}

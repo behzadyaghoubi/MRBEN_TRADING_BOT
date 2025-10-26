@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2025-10-26T19:09:34.517489+00:00",
+  "environment": {
+    "python": "3.13.3",
+    "platform": "Linux-6.1.147-x86_64-with-glibc2.41"
+  },
+  "prereqs": {
+    "mrben_fx_present": false,
+    "mrben_fx_error": "ModuleNotFoundError: No module named 'mrben_fx'",
+    "metatrader5_present": false,
+    "metatrader5_error": "ModuleNotFoundError: No module named 'MetaTrader5'",
+    "configs": {
+      "configs/live_multi.yaml": false,
+      "configs/live_multi_crypto.yaml": false,
+      "config/live_multi.yaml": false,
+      "config/live_multi_crypto.yaml": false
+    }
+  },
+  "gates": {
+    "MT5_CONNECTION": {
+      "status": "RED",
+      "reason": "MetaTrader5 module not available in environment"
+    },
+    "DATA_FRESHNESS": {
+      "status": "RED",
+      "reason": "No data bridge; CLI mrben_fx not present to verify H1 bars"
+    },
+    "ENSEMBLE_SANITY": {
+      "status": "RED",
+      "reason": "mrben_fx package not found; ensemble and calibrator unavailable"
+    },
+    "GUARDRAILS": {
+      "status": "RED",
+      "reason": "Guardrail verification unavailable without CLI; fail-closed"
+    },
+    "PPO_POLICY": {
+      "status": "AMBER",
+      "reason": "Optional; policy file not located in this workspace"
+    },
+    "RISK_LIMITS": {
+      "status": "RED",
+      "reason": "Cannot confirm caps/cooldown/drawdown without runtime; fail-closed"
+    }
+  },
+  "gate_summary": "RED"
+}
